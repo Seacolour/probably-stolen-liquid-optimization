@@ -1,0 +1,12 @@
+[Bb]in/
+[Oo]bj/
+artifacts/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.dll
+*.pdb
+*.log
+*.es3

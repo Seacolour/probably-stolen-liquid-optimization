@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>seacolour_overnight_timing</ID>
+  <Name>液体模拟优化</Name>
+  <Author>Seacolour</Author>
+  <ModVersion>0.4.1</ModVersion>
+  <Description>完整执行首轮原版逐秒模拟，再把已判定稳定的液体容器移出后续轮次。兼容正式版 100-Rev13，包含可关闭的优化开关和过夜计时。 / Keeps the first vanilla tick and removes verified stable liquids from the remaining overnight ticks. Tested on 100-Rev13.</Description>
+  <GameVersions>
+    <Version>0.46D</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>OvernightTiming.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>

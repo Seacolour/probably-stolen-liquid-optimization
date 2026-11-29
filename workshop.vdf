@@ -1,0 +1,24 @@
+"workshopitem"
+{
+    "appid"             "4348910"
+    "publishedfileid"   "3848038964"
+    "visibility"        "0"
+    "title"             "液体模拟优化"
+    "description"       "通过优化原版的逐秒模拟机制，来缩短睡觉后的黑屏等待。过夜时先完整执行第一轮原版逐秒模拟，再依据液体成分、温度和存放位置，移出已经稳定的容器。加热板里的容器、还有余热的液体和仍在反应的混合液会继续模拟。
+
+实测案例
+同一份存档中，整段过夜从 5.26 秒降至 2.50 秒，逐秒模拟从 3.63 秒降至 0.88 秒。实际收益取决于你的库存和启用的模组。
+
+安装与兼容性
+订阅后在改装件菜单启用并重启游戏。首版针对正式版 100-Rev13。在未核对的游戏版本或遇到未核对的逐秒回调（例如冰箱）时，该晚保留完整原版模拟。可以在模组设置的「过夜实验」关闭「首轮后跳过稳定液体」。每晚的计时可在 F8 或 Player.log 中查看。
+
+Liquid Simulation Optimization
+Shortens the black-screen wait after going to sleep by optimizing the game's overnight tick simulation. The mod runs the first vanilla tick in full, then skips the remaining ticks for containers whose liquid state has stabilized, based on their contents, temperature, and storage location. Containers on heating plates, liquids that still hold heat, and mixtures that are still reacting continue to be simulated.
+
+Test results
+On the same save, the full overnight transition dropped from 5.26 seconds to 2.50 seconds, and per-second simulation took 0.88 seconds instead of 3.63 seconds. Results depend on your inventory and enabled mods.
+
+Installation and compatibility
+Subscribe, enable the mod in the in-game Mods menu, and restart the game. This release targets the stable 100-Rev13 build. On untested game versions or when the mod encounters a per-second callback it has not been verified against (for example, a fridge's), that night uses the full vanilla simulation. To turn off the optimization, disable Skip Stable Liquids After the First Tick (首轮后跳过稳定液体) under Overnight Experiments (过夜实验) in the mod settings. You can view each night's timings in the F8 developer console or Player.log."
+    "changenote"        "更新首版名称与封面 / Update the first release title and preview (0.4.1)."
+}
